@@ -1,9 +1,8 @@
 # Crypto Fails - Projet 2
 
-## Documents du projet
+## Rapport du projet
 
 - [Rapport PDF](documents/Rapport_Projet_Crypto_Fails.pdf)
-- [Présentation PowerPoint](documents/Presentation_Projet_Crypto_Fails.pptx)
 
 Le projet contient deux paquets Python. Le premier présente les comportements vulnérables et le second présente les corrections. Chaque commande exécute un seul cas, de `c1` à `c4`.
 
